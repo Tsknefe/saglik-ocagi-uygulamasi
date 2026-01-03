@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Local DB
+*.mdf
+*.ldf
+
+# Config
+appsettings.Development.json
